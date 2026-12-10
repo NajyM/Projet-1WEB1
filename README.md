@@ -2,11 +2,11 @@
 
 Site pour voir les films à l'affiche du cinéma, avec l'API OMDb.
 
-Lien du dépôt GitHub : (mettre le lien ici)
+Lien du dépôt GitHub : https://github.com/NajyM/Projet-1WEB1.git
 
 ## Lancer le projet
 
-1. Mettre sa clé API dans `js/api.js`
+1.  Clé API dans `js/api.js`
 2. `npm install`
 3. `npm start`
 
@@ -15,9 +15,3 @@ Lien du dépôt GitHub : (mettre le lien ici)
 - `index.html` : films tendances
 - `search.html` : recherche de films
 - `movie.html` : détails d'un film
-
-## Branches
-
-- `main` : version finale
-- `develop` : version en cours
-- une branche par page : `feature/accueil`, `feature/recherche`, `feature/film`
