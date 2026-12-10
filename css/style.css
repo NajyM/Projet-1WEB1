@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f2f2f2;
+}
+
+header {
+  background-color: #8b0000;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+}
+
+main {
+  padding: 15px;
+}
+
+/* mobile : une seule colonne */
+.liste {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+.carte {
+  background-color: white;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+img {
+  max-width: 100%;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #8b0000;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+a:focus, button:focus, input:focus {
+  outline: 3px solid orange;
+}
+
+/* tablette */
+@media (min-width: 600px) {
+  .liste {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ordinateur */
+@media (min-width: 900px) {
+  .liste {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .details {
+    display: flex;
+    gap: 20px;
+  }
+
+  .details img {
+    width: 300px;
+  }
+}
